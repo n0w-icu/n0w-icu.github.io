@@ -7,7 +7,7 @@
 
     <title>EnergieMonitor Goslar</title>
 
-    <!-- iOS Web-App -->
+    <!-- iOS Web-App Einstellungen -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style"
           content="default">
@@ -27,11 +27,9 @@
         }
 
         body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            display: block;
             min-height: 100vh;
-            padding: 10px;
+            padding: 0;
             background-color: #f4f6f8;
             font-family: -apple-system,
                          BlinkMacSystemFont, sans-serif;
@@ -39,13 +37,15 @@
 
         energiemonitor-widget {
             display: block;
-            width: 300px;
-            height: 300px;
+            width: 100%;
             max-width: 100%;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
         }
     </style>
 
-    <!-- RICHTIGES E.ON WIDGET-SKRIPT -->
+    <!-- E.ON EnergieMonitor Widget -->
     <script type="module"
         src="https://widgets.energiemonitor.de/build/energiemonitorwidget.js">
     </script>
