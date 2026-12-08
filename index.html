@@ -1,53 +1,33 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Energiemonitor Landkreis Goslar</title>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>EnergieMonitor Goslar</title>
+  
+  <!-- iOS Web-App (PWA) Einstellungen -->
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Energiemonitor">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Energie GS">
 
+  <!-- E.ON EnergieMonitor Skript -->
+  <script type="module" src="https://energiemonitor.de"></script>
+  
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html, body {
+    * { box-sizing: border-box; }
+    body {
       margin: 0;
-      padding: 0;
-      width: 100%;
-      min-height: 100%;
-      font-family: Arial, sans-serif;
-    }
-
-    .widget-container {
-      width: 100%;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
       min-height: 100vh;
-      min-height: 100dvh;
-      padding: 10px;
-    }
-
-    energiemonitor-widget {
-      display: block;
-      width: 100%;
-      height: 95vh;
-      height: 95dvh;
+      background-color: #f4f6f8;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
     }
   </style>
-
-  <script type="module"
-    src="https://widgets.energiemonitor.de/build/energiemonitorwidget.js">
-  </script>
 </head>
-
 <body>
-  <div class="widget-container">
-    <energiemonitor-widget
-      region="landkreis-goslar">
-    </energiemonitor-widget>
-  </div>
+  <energiemonitor-widget region="landkreis-goslar" size="box"></energiemonitor-widget>
 </body>
 </html>
